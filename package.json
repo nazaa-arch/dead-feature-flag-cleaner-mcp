@@ -1,0 +1,16 @@
+{
+  "name": "dead-feature-flag-cleaner-mcp",
+  "version": "1.0.0",
+  "description": "Python AST & TypeScript MCP server combining deterministic dead-branch pruning with AI agent verification to clean stale feature flags and unreachable code.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "mcp:serve": "python -m flag_cleaner.cli serve"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
