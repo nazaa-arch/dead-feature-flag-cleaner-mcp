@@ -1,5 +1,7 @@
 # Dead Feature-Flag & Stale Code Cleaner MCP
 
+[![CI](https://github.com/nazaa-arch/dead-feature-flag-cleaner-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/dead-feature-flag-cleaner-mcp/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Python AST & TypeScript MCP server combining deterministic dead-branch pruning with AI agent verification to clean stale feature flags and unreachable code.
 
 Server MCP (Model Context Protocol) berbasis Python AST dan TypeScript yang menggabungkan pemangkasan cabang mati (*dead-branch pruning*) secara deterministik dengan verifikasi agen AI untuk membersihkan *feature flag* usang.
